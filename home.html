@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Workout Lists</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" />
+</head>
+<body>
+  <div class="min-h-screen bg-gradient-to-b from-[#3a5a5a] to-[#2aa1b1] flex flex-col p-4 relative font-sans">
+    
+    <header class="flex items-center justify-between mb-12">
+      <div class="flex items-center gap-2">
+        <div class="w-8 h-8 rounded-full bg-white flex items-center justify-center">
+          <i class="fas fa-check text-black text-sm"></i>
+        </div>
+        <span class="text-black font-semibold text-base">Workout Lists</span>
+      </div>
+      <div class="flex gap-6 text-black text-xl">
+        <a href="search.html">
+          <i class="fas fa-search cursor-pointer"></i>
+        </a>
+        <i class="fas fa-user-circle cursor-pointer"></i>
+      </div>
+    </header>    
+    <main class="grid grid-cols-2 gap-5">
+      <button class="bg-white rounded-xl py-3 px-6 font-semibold text-black border border-[#3ae89f]">Workout</button>
+      <button class="bg-white rounded-xl py-3 px-6 font-semibold text-black border border-[#3ae89f]">Personal</button>
+      <button class="bg-white rounded-xl py-3 px-6 font-semibold text-black border border-[#3ae89f]">Shopping</button>
+      <button class="bg-white rounded-xl py-3 px-6 font-semibold text-black border border-[#3ae89f]">Default</button>
+    </main>
+
+    <a href="behavioral.html">
+      <button
+        aria-label="Add new list"
+        class="absolute bottom-6 right-6 size-12 rounded-full bg-black text-white text-3xl flex items-center justify-center shadow-lg"
+      >
+        +
+      </button>
+    </a>
+
+  </div>
+</body>
+</html>

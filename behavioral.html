@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Behavioral Problems</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"
+  />
+  <style>
+    .btn-shadow {
+      box-shadow: 4px 4px 6px rgba(0, 0, 0, 0.5);
+    }
+  </style>
+</head>
+<body>
+  <div
+    class="min-h-screen flex flex-col p-6"
+    style="background: linear-gradient(180deg, #3a4a4c 0%, #1fa1a9 100%)"
+  >
+    <a href="home.html">
+      <button
+        aria-label="Back"
+        class="text-black text-2xl w-8 h-8 flex items-center justify-center mb-8"
+      >
+        <i class="fas fa-arrow-left"></i>
+      </button>
+    </a>
+
+    <h1 class="font-bold text-black text-4xl max-w-10xl justify-center">
+      What are your <br />behavioral problems?
+    </h1>
+
+    <input 
+      type="text" 
+      placeholder="Type Here"
+      class="w-full max-w-10xl py-3 px-10 rounded-lg shadow-lg focus:outline-none focus:ring-10 focus:ring-cyan-400"
+    />
+
+    <div class="flex justify-end mt-auto">
+      <a href="set.html">
+        <button
+          class="btn-shadow bg-[#1f4e4f] text-white text-xs font-semibold rounded-full px-6 py-2"
+        >
+          DONE
+        </button>
+      </a>
+    </div>
+  </div>
+</body>
+</html>
